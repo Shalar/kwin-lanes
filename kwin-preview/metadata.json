@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [{ "Name": "KWin-Lanes contributors" }],
+        "Category": "Window Management",
+        "Description": "Part of KWin-Lanes, keep enabled together with it. Shows the lane a window will fill when dragged to the top edge.",
+        "EnabledByDefault": false,
+        "Icon": "view-split-left-right",
+        "Id": "kwin-lanes-dragpreview",
+        "License": "GPL-2.0-or-later",
+        "Name": "KWin-Lanes: Drag Preview (helper)",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API": "declarativescript",
+    "X-Plasma-MainScript": "ui/main.qml"
+}

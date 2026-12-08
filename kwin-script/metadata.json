@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [{ "Name": "KWin-Lanes contributors" }],
+        "Category": "Window Management",
+        "Description": "Monitor splitting: a panel task manager split at the KWin tile lanes, and maximize fills the lane",
+        "EnabledByDefault": false,
+        "Icon": "view-split-left-right",
+        "Id": "kwin-lanes",
+        "License": "GPL-2.0-or-later",
+        "Name": "KWin-Lanes",
+        "Version": "0.1.0"
+    },
+    "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted",
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}

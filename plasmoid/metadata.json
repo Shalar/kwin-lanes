@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "KWin-Lanes contributors" }],
+        "Category": "Windows and Tasks",
+        "Description": "Icon task manager that splits itself at the KWin tile lanes",
+        "Icon": "view-split-left-right",
+        "Id": "org.kwinlanes.tasks",
+        "License": "GPL-2.0-or-later",
+        "Name": "Lane Tasks",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

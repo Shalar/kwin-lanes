@@ -1,0 +1,8 @@
+# Editor and OS clutter
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Local Claude Code settings
+.claude/
